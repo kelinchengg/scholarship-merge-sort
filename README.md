@@ -124,7 +124,10 @@ python app.py
 Then open the local URL printed in the terminal (usually http://127.0.0.1:7860).
 
 ## Render Link
-_(add your Render URL here)_
+
+https://scholarship-quest.onrender.com/
+
+Note: this uses Render's free tier
 
 ## Testing
 | # | Test case | Input | Expected Output                     | Actual Output                                                                                    | Pass? |
