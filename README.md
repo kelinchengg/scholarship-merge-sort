@@ -64,6 +64,10 @@ Final scores range from 0 to 100 and are rounded to 2 decimals for display.
 
 ![Error message](screenshots/error.png)
 
+**Demo video:**
+
+[![Demo video](https://img.youtube.com/vi/zz0oqd1qhOk/0.jpg)](https://youtu.be/zz0oqd1qhOk)
+
 ## Problem Breakdown & Computational Thinking
 
 ### Decomposition
