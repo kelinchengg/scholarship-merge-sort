@@ -124,5 +124,11 @@ All tests are automated in `test_app.py`. The function `sorted()` is used only t
 
 ## Author & AI Acknowledgment
 - **Author:** _Kelin Cheng_
-- **AI use:** _Level 4 AI was utilized in order to draft the README and code related to the visuals and game visualization. This includes the retro display, Gradio features, styling and sound effects, and Gradio layout. AI was also used to debug and plan the algorithm and problem-solving sections; this includes scoring, input parsing/validation, and the merge sort algorithm. Ultimately, all ideas for this project were determined by myself. As well, I remain fully responsbile for the integrity and accuracy of the work AI has done by double checking it and editing it._
-- **Sources:** _(any references used)_
+- **AI use:** _I used Claude (Anthropic) throughout this project. Level 4 AI was utilized; AI generated the code for both the algorithm and problem-solving sections (scoring, input validation) and the visual and game sections (retro display, styling and sound effects, and Gradio layout). It also aided me in creating the automated tests in `test_app.py` and the first draft of this README. Ultimately, I chose the scholarship shortlist problem and merge sort, came up with the scoring weightings, and directed the gamification and retro visual style. I set up the Github repository and Render deployment, ran and tested the app, and reviewed and edited the code and README. I am fully responsible for the accuracy and integrity of the submitted work._
+- **Sources:** 
+  - _Claude (Anthropic): AI assistance, as described above_
+  - _[Gradio documentation](https://www.gradio.app/docs): GUI library_
+  - _[Google Fonts](https://fonts.google.com/): "Press Start 2P" and "VT323" pixel fonts_
+  - _CISC 121 lecture notes on Merge Sort (Queen's University, Fall 2026)_
+  - _[Render](https://render.com/): app hosting_
+  - _Visual style inspired by retro handheld RPG games_
