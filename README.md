@@ -44,11 +44,25 @@ final_score = 100 × ( 0.50 × (GPA / 4.3)
 Final scores range from 0 to 100 and are rounded to 2 decimals for display.
 
 ## Demo
-Watch mode: ![Watch mode](screenshots/watch-mode.png)
-Play mode: ![Play mode](screenshots/play-mode.png)
-Play mode result: ![Play mode result](screenshots/play-mode-result.png)
-Final ranking: ![Final ranking](screenshots/final-ranking.png)
-Error message: ![Error message](screenshots/error.png)
+**Watch mode** (sort in progress):
+
+![Watch mode](screenshots/watch-mode.png)
+
+**Play mode** (matchup):
+
+![Play mode](screenshots/play-mode.png)
+
+**Play mode result:**
+
+![Play mode result](screenshots/play-mode-result.png)
+
+**Final ranking:**
+
+![Final ranking](screenshots/final-ranking.png)
+
+**Error message** (invalid input):
+
+![Error message](screenshots/error.png)
 
 ## Problem Breakdown & Computational Thinking
 
