@@ -44,7 +44,11 @@ final_score = 100 × ( 0.50 × (GPA / 4.3)
 Final scores range from 0 to 100 and are rounded to 2 decimals for display.
 
 ## Demo
-_(screenshots / GIF go here — see `screenshots/`)_
+Watch mode: ![Watch mode](screenshots/watch-mode.png)
+Play mode: ![Play mode](screenshots/play-mode.png)
+Play mode result: ![Play mode result](screenshots/play-mode-result.png)
+Final ranking: ![Final ranking](screenshots/final-ranking.png)
+Error message: ![Error message](screenshots/error.png)
 
 ## Problem Breakdown & Computational Thinking
 
@@ -94,8 +98,8 @@ flowchart TD
 
 ## Steps to Run locally
 ```bash
-git clone <your-repo-url>
-cd <repo-folder>
+git clone <https://github.com/kelinchengg/scholarship-merge-sort.git>
+cd <scholarship-merge-sort>
 pip install -r requirements.txt
 python app.py
 ```
@@ -121,6 +125,8 @@ _(add your Render URL here)_
 | 12 | Matches Python's sort | 200 random lists | Same as `sorted(..., reverse=True)` | All 200 matched                                                                                  | ✅ |
 
 All tests are automated in `test_app.py`. The function `sorted()` is used only there in order to test the output and correctness of my Merge sort algorithm.    
+
+![Test results](screenshots/tests.png)
 
 ## Author & AI Acknowledgment
 - **Author:** _Kelin Cheng_
