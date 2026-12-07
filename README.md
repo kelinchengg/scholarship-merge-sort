@@ -20,10 +20,10 @@ A scholarship committee has a list of applicants, each with a GPA, number of vol
 - 🟩 **Merged:** the new sorted section flashes green after a merge finishes.
 - ⬜ **Waiting:** grey applicants aren't involved in the current step.
 - A dialog box explains every step in plain language; a HUD shows the step counter.
-- Controls: First / Back / Next / Last, a **Auto-play** with a speed slider, and sound effects.
+- Controls: First / Back / Next / Last, an **Auto-play** with a speed slider, and sound effects.
 
 **There are two modes:**
-- **Watch mode:** step through or auto-play the whole sort with all scores visible.
+- **Watch mode:** step through or autoplay the whole sort with all scores visible.
 - **Play mode:** at every matchup, the two scores are hidden and only the stats (GPA, hours, essay) are shown. The player guesses which applicant has the higher final score, earning +10 points per correct guess and building a streak. Scores are revealed only after an applicant has been in a matchup, and the final ranking stays hidden until the end. This turns every comparison Merge Sort makes into a question, so the player learns both the scoring formula and the merge step. This adds a 'game' element which can provide entertainment to users.
 
 ## Final Score Formula
@@ -90,7 +90,8 @@ Final scores range from 0 to 100 and are rounded to 2 decimals for display.
 ### Algorithm Design
 - **Input (GUI):** a textbox where each line is `name, GPA, volunteer_hours, essay_score`, a "Generate random applicants" button, and a number box for **N**.
 - **Process:** validate → calculate scores → Merge Sort with step recording.
-- **Output (GUI):** a step viewer (Previous / Next), the full ranking table, the top N shortlist, and a plain-language summary (e.g. "The top 3 applicants are…").
+- **Output (GUI):** a step viewer (Back / Next / Autoplay), the full ranking table, the top N shortlist, and a plain-language summary (e.g. "The top 3 applicants are…").
+- No data files are needed: applicants and their info are typed in or randomly generated with the Random Party button
 
 **Data types:** each applicant is a dictionary `{"name": str, "gpa": float, "hours": float, "essay": float, "score": float}`. The applicant list is a Python `list` of these dictionaries. Each recorded step is a dictionary describing the action and a snapshot of the sublists.
 
@@ -116,8 +117,8 @@ flowchart TD
 
 ## Steps to Run locally
 ```bash
-git clone <https://github.com/kelinchengg/scholarship-merge-sort.git>
-cd <scholarship-merge-sort>
+git clone https://github.com/kelinchengg/scholarship-merge-sort.git
+cd scholarship-merge-sort
 pip install -r requirements.txt
 python app.py
 ```
@@ -127,7 +128,7 @@ Then open the local URL printed in the terminal (usually http://127.0.0.1:7860).
 
 https://scholarship-quest.onrender.com/
 
-Note: this uses Render's free tier
+Note: this uses Render's free tier; the app may a little bit to wake up
 
 ## Testing
 | # | Test case | Input | Expected Output                     | Actual Output                                                                                    | Pass? |
@@ -151,7 +152,7 @@ All tests are automated in `test_app.py`. The function `sorted()` is used only t
 
 ## Author & AI Acknowledgment
 - **Author:** _Kelin Cheng_
-- **AI use:** _I used Claude (Anthropic) throughout this project. Level 4 AI was utilized; AI generated the code for both the algorithm and problem-solving sections (scoring, input validation) and the visual and game sections (retro display, styling and sound effects, and Gradio layout). It also aided me in creating the automated tests in `test_app.py` and the first draft of this README. Ultimately, I chose the scholarship shortlist problem and merge sort, came up with the scoring weightings, and directed the gamification and retro visual style. I set up the Github repository and Render deployment, ran and tested the app, and reviewed and edited the code and README. I am fully responsible for the accuracy and integrity of the submitted work._
+- **AI use:** _I used Claude (Anthropic) throughout this project. Level 4 AI was utilized; AI generated the code for both the algorithm and problem-solving sections (scoring, input validation) and the visual and game sections (retro display, styling and sound effects, and Gradio layout). It also aided me in creating the automated tests in `test_app.py` and the first draft of this README. Ultimately, I chose the scholarship shortlist problem and merge sort, came up with the scoring weightings, and directed the gamification and retro visual style. I set up the GitHub repository and Render deployment, ran and tested the app, and reviewed and edited the code and README. I am fully responsible for the accuracy and integrity of the submitted work._
 - **Sources:** 
   - _Claude (Anthropic): AI assistance, as described above_
   - _[Gradio documentation](https://www.gradio.app/docs): GUI library_
